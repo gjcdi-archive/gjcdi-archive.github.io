@@ -107,7 +107,7 @@ if (!list.length) throw new Error('Birorta maqola ham joylanmadi');
 await mkdir(OUT, { recursive: true });
 for (const a of list) await writeFile(`${OUT}/articles/${a.id}/index.html`, article(a));
 const groups = Map.groupBy ? Map.groupBy(list, a => a.date.slice(0, 4)) : list.reduce((m, a) => m.set(a.date.slice(0, 4), [...(m.get(a.date.slice(0, 4)) || []), a]), new Map());
-await writeFile(`${OUT}/index.html`, page('en', `GJCDI Archive – ${NAME}`, `<meta name="description" content="Open-access archive of articles published in ${NAME}.">\n`,
+await writeFile(`${OUT}/index.html`, page('en', `GJCDI Archive – ${NAME}`, `<meta name="description" content="Open-access archive of articles published in ${NAME}.">\n` + (conf.google || []).map(t => `<meta name="google-site-verification" content="${esc(t)}">\n`).join(''),
   `<h1>Article archive</h1><p>Full texts of articles published in <a href="${JOURNAL}">${NAME}</a>, free to read and download.</p>` +
   [...groups].map(([y, L]) => `<h2>${y}</h2><ul class="list">${L.map(a => `<li><a href="/articles/${a.id}/">${esc(a.title)}</a><br><span class="mut">${a.authors.map(esc).join(', ')} · ${esc(src(a))} · <a href="/articles/${a.id}/${a.file}">PDF</a></span></li>`).join('')}</ul>`).join('')));
 await writeFile(`${OUT}/style.css`, CSS);
