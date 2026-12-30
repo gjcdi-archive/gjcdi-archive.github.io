@@ -1,0 +1,7 @@
+:root{color-scheme:light dark;--bg:#fbfaf7;--fg:#1d2733;--mut:#5a6675;--line:#d9d6cd;--acc:#12386b}
+@media(prefers-color-scheme:dark){:root{--bg:#15191f;--fg:#e6e8eb;--mut:#a0aab6;--line:#333a44;--acc:#9cc2f5}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.6 Georgia,"Times New Roman",serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:20px}header{border-bottom:1px solid var(--line);font-size:16px}a{color:var(--acc)}
+h1{font-size:30px;line-height:1.25;margin:20px 0 10px;overflow-wrap:anywhere;text-wrap:balance}h2{font-size:20px;margin:32px 0 8px}
+.au{font-size:19px;margin:0 0 6px}.mut,footer{color:var(--mut);font-size:16px}.pdf{display:inline-block;margin:14px 0;padding:10px 18px;border:2px solid var(--acc);text-decoration:none;font-weight:bold}
+ul.list{list-style:none;padding:0}ul.list li{padding:14px 0;border-bottom:1px solid var(--line)}ol li{margin:6px 0;overflow-wrap:anywhere}footer{border-top:1px solid var(--line);margin-top:40px}

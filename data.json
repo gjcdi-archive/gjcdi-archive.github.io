@@ -1,0 +1,115 @@
+{
+ "1": {
+  "id": 1,
+  "url": "https://glob-journal.uz/index.php/gjcdi/article/view/1",
+  "title": "ZAMONAVIY TA’LIM JARAYONINI TASHKIL ETISHNING NAZARIY-METODIK ASOSLARI",
+  "authors": [
+   "Usmonov Oyatulla"
+  ],
+  "date": "2026/03/20",
+  "vol": "1",
+  "iss": "1",
+  "first": "1",
+  "last": "5",
+  "issn": "",
+  "doi": "",
+  "abs": "Mazkur maqolada ta’lim va pedagogika tushunchalarining o‘zaro bog‘liqligi, pedagogik jarayonning tarkibiy qismlari hamda zamonaviy ta’lim tizimida samarali o‘qitishni ta’minlovchi metodik yondashuvlar tahlil qilinadi. Ta’limning maqsad, mazmun, metod, vosita, baholash va natija kabi elementlari yagona tizim sifatida ko‘rib chiqilib, pedagogikaning nazariy va amaliy vazifalari yoritiladi. Shuningdek, shaxsga yo‘naltirilgan yondashuv, interfaol metodlar, refleksiya, kompetensiyaviy ta’lim va pedagogik muloqotning ahamiyati asoslab beriladi. Tadqiqotda tahlil, qiyoslash, umumlashtirish va tizimli yondashuv metodlaridan foydalanildi. Natijada pedagogik faoliyat samaradorligi o‘quvchi faolligi, o‘qituvchi mahorati hamda ta’lim muhiti o‘rtasidagi uyg‘unlikka bog‘liq ekani ko‘rsatildi. Maqola ta’lim jarayonini ilmiy asosda loyihalash, dars sifatini oshirish va pedagogik qarorlarni asosli qabul qilishda nazariy-metodik manba sifatida xizmat qiladi.",
+  "kw": [
+   "ta’lim",
+   "pedagogika",
+   "didaktika",
+   "pedagogik jarayon",
+   "interfaol metodlar",
+   "kompetensiya",
+   "baholash",
+   "pedagogik mahorat",
+   "ta’lim sifati",
+   "shaxsga yo‘naltirilgan yondashuv."
+  ],
+  "refs": [],
+  "file": "gjcdi-1.pdf",
+  "lang": "uz"
+ },
+ "52": {
+  "id": 52,
+  "url": "https://glob-journal.uz/index.php/gjcdi/article/view/52",
+  "title": "ВИРТУАЛЬНАЯ И ДОПОЛНЕННАЯ РЕАЛЬНОСТЬ (VR/AR) ЭКСКУРСИОННЫХ УСЛУГАХ",
+  "authors": [
+   "Мейлиев Абдугани",
+   "Жуманазаров Бекзод"
+  ],
+  "date": "2026/06/03",
+  "vol": "1",
+  "iss": "3",
+  "first": "247",
+  "last": "249",
+  "issn": "",
+  "doi": "10.5281/zenodo.20514138",
+  "abs": "В статье рассматриваются возможности применения технологий виртуальной и дополненной реальности в экскурсионных услугах. Описаны основные направления цифровизации туристического опыта, преимущества VR/AR- экскурсий для доступности и персонализации услуг. Предложены меры по интеграции инновационных технологий в туристическую индустрию и совершенствованию экскурсионных программ.",
+  "kw": [
+   "виртуальная реальность",
+   "дополненная реальность",
+   "экскурсионные услуги",
+   "туризм",
+   "цифровизация",
+   "инновации",
+   "доступность."
+  ],
+  "refs": [
+   "1. Altbach P.G., Reisberg L., Rumbley L.E. Trends in Global Higher Education:",
+   "Tracking an Academic Revolution. UNESCO, 2019.",
+   "2. Marginson S. The global transformation of higher education.",
+   "CambridgeUniversity Press, 2021.",
+   "3. OECD. Education at a Glance 2023: OECD Indicators. OECD Publishing,2023."
+  ],
+  "file": "gjcdi-52.pdf",
+  "lang": "ru"
+ },
+ "69": {
+  "id": 69,
+  "url": "https://glob-journal.uz/index.php/gjcdi/article/view/69",
+  "title": "AXBOROT TIZIMLARIDA BIOMETRIK AUTENTIFIKATSIYA TEXNOLOGIYALARINING ALGORITMLARI",
+  "authors": [
+   "Oyatulla Usmonov",
+   "Rozaliyev Abdumalik"
+  ],
+  "date": "2026/06/06",
+  "vol": "1",
+  "iss": "3",
+  "first": "327",
+  "last": "335",
+  "issn": "",
+  "doi": "10.5281/zenodo.20570770",
+  "abs": "Ushbu maqola axborot tizimlarida biometrik autentifikatsiyaning asosiy algoritmlarini — barmoq izi tanish (minutsiya va CNN-asosli), yuz tanish (Eigenfaces, PCA, ArcFace), iris tanish (Daugman IrisCodes) hamda ovoz autentifikatsiyasi (GMM-UBM, x-vektor) usullarini tizimli ravishda tahlil qiladi. Har bir algoritmning matematik asosi, aniqlik ko'rsatkichlari (FAR, FRR, EER) va axborot tizimlarida amaliy qo'llanilishi ko'rib chiqiladi. Sun'iy intellekt usullari — xususan, konvolyutsion va rekurrent neyron tarmoqlar — biometrik aniqlikka qo'shgan hissasi miqdoriy baholangan. Ko'p modal biometrik tizimlarning bir modal tizimlarga nisbatan afzalliklari eksperimental ma'lumotlar asosida ko'rsatilgan. Maqola natijalarida biometrik algoritmlarni axborot xavfsizligi tizimlariga integratsiya qilishning optimal strategiyalari taklif etilgan.",
+  "kw": [
+   "biometrik autentifikatsiya",
+   "barmoq izi tanish",
+   "yuz tanish",
+   "iris tanish",
+   "FAR",
+   "FRR",
+   "EER",
+   "chuqur o'rganish",
+   "ArcFace",
+   "axborot xavfsizligi."
+  ],
+  "refs": [
+   "[1] Verizon. (2023). Data Breach Investigations Report (DBIR) 2023. Verizon Business. https://www.verizon.com/business/resources/reports/dbir/",
+   "[2] Taigman, Y., Yang, M., Ranzato, M., & Wolf, L. (2014). DeepFace: Closing the gap to human-level performance in face verification. Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 1701–1708. https://doi.org/10.1109/CVPR.2014.220",
+   "[3] Deng, J., Guo, J., Xue, N., & Zafeiriou, S. (2019). ArcFace: Additive angular margin loss for deep face recognition. Proceedings of the IEEE/CVF CVPR, 4690–4699. https://doi.org/10.1109/CVPR.2019.00482",
+   "[4] ISO/IEC 19795-1:2021. Information technology — Biometric performance testing and reporting — Part 1: Principles and framework. International Organization for Standardization.",
+   "[5] Watson, C.I., & Wilson, C.L. (1992). NIST Special Database 4: NIST 8-Bit Gray Scale Images of Fingerprint Image Groups (FIGS). NIST Technical Report NISTIR 4768.",
+   "[6] Neurotechnology. (2023). VeriFinger 12.0 SDK performance evaluation on FVC2004. Neurotechnology White Paper. https://www.neurotechnology.com",
+   "[7] Huang, G.B., Mattar, M., Berg, T., & Learned-Miller, E. (2008). Labeled Faces in the Wild: A database for studying face recognition in unconstrained environments. Workshop on Faces in Real-Life Images: Detection, Alignment, and Recognition. ECCV 2008.",
+   "[8] Blanz, V., & Vetter, T. (2003). Face recognition based on fitting a 3D morphable model. IEEE Transactions on Pattern Analysis and Machine Intelligence, 25(9), 1063–1074. https://doi.org/10.1109/TPAMI.2003.1227983",
+   "[9] Daugman, J. (2004). How iris recognition works. IEEE Transactions on Circuits and Systems for Video Technology, 14(1), 21–30. https://doi.org/10.1109/TCSVT.2003.818350",
+   "[10] Grother, P., Matey, J., & Quinn, G. (2018). IREX 10: Identification — Performance of Iris Recognition Algorithms. NIST Internal Report 8219. https://doi.org/10.6028/NIST.IR.8219",
+   "[11] Snyder, D., Garcia-Romero, D., Sell, G., Povey, D., & Khudanpur, S. (2018). X-vectors: Robust DNN embeddings for speaker recognition. IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 5329–5333. https://doi.org/10.1109/ICASSP.2018.8461375",
+   "[12] Ross, A., & Jain, A.K. (2003). Information fusion in biometrics. Pattern Recognition Letters, 24(13), 2115–2125. https://doi.org/10.1016/S0167-8655(03)00079-5",
+   "[13] Grother, P., Ngan, M., & Hanaoka, K. (2020). FRVT MORPH: Face Recognition Vendor Test — Part 4: MORPH Performance. NIST Internal Report 8292. https://doi.org/10.6028/NIST.IR.8292",
+   "[14] Grother, P., Ngan, M., & Hanaoka, K. (2019). Face Recognition Vendor Test (FRVT) Part 3: Demographic Effects. NIST Internal Report 8280. https://doi.org/10.6028/NIST.IR.8280"
+  ],
+  "file": "gjcdi-69.pdf",
+  "lang": "uz"
+ }
+}
