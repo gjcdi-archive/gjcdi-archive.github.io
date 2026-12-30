@@ -35,7 +35,10 @@ async function load(id) {
   const all = n => d.querySelectorAll('meta').filter(m => (m.getAttribute('name') || '').toLowerCase() === n.toLowerCase()).map(m => clean(m.getAttribute('content'))).filter(Boolean);
   const one = n => all(n)[0] || '';
   const lic = [...all('DC.Rights'), ...d.querySelectorAll('a[rel=license]').map(a => a.getAttribute('href') || '')].find(x => /creativecommons\.org\/licenses\/by\/4\.0/i.test(x));
-  if (!lic) throw new Error('CC BY 4.0 litsenziyasi yo‘q, joylanmadi');
+  // yangi maqolalarda litsenziya teg emas, sahifadagi matn ko‘rinishida turadi
+  const txt = clean(d.querySelector('.item.copyright')?.textContent);
+  const byText = /CC BY 4\.0|Creative Commons Attribution 4\.0/i.test(txt) && !/NonCommercial|NoDerivat|ShareAlike|BY-(NC|ND|SA)/i.test(txt);
+  if (!lic && !byText) throw new Error('CC BY 4.0 litsenziyasi yo‘q, joylanmadi');
   const gal = d.querySelectorAll('a.obj_galley_link').map(a => ({ t: clean(a.text), h: new URL(a.getAttribute('href'), url).href }));
   const pdfUrl = one('citation_pdf_url') || (gal.find(g => /^pdf/i.test(g.t))?.h || '').replace('/article/view/', '/article/download/');
   if (!pdfUrl) throw new Error('PDF yo‘q');
