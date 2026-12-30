@@ -65,6 +65,43 @@
   "file": "gjcdi-52.pdf",
   "lang": "ru"
  },
+ "64": {
+  "id": 64,
+  "url": "https://glob-journal.uz/index.php/gjcdi/article/view/64",
+  "title": "УСТОЙЧИВЫЙ ТУРИЗМ: ЭКОЛОГИЧЕСКИЕ ИННОВАЦИИ И «ЗЕЛЁНЫЕ» ОТЕЛИ",
+  "authors": [
+   "Мейлиев Абдугани",
+   "Адель Мухамедсадыкова"
+  ],
+  "date": "2026/06/04",
+  "vol": "1",
+  "iss": "3",
+  "first": "297",
+  "last": "304",
+  "issn": "",
+  "doi": "10.5281/zenodo.20537113",
+  "abs": "Данная статья исследует значимость устойчивого туризма в контексте экологических инноваций и «зелёных» отелей. Используя структуру IMRAD (Введение, Методология, Результаты и Обсуждение), исследование анализирует актуальные проблемы, направленные на минимизацию воздействия современной туриндустрии на окружающую среду. В частности, в статье рассматриваются инновационные технологии, меры по экономии ресурсов и процессы экологической сертификации, применяемые при строительстве и управлении «зелёными» отелями. Результаты исследования позволяют сделать важные выводы об экономических и экологических преимуществах практик устойчивого туризма, а также о перспективах их дальнейшего развития. Данная работа служит ценным источником для специалистов туристической отрасли, политиков и исследователей.",
+  "kw": [
+   "устойчивый туризм",
+   "экологические инновации",
+   "«зелёные» отели",
+   "IMRAD",
+   "охрана окружающей среды."
+  ],
+  "refs": [
+   "1. Аль-Аззам, М., & Аль-Хамарне, И. (2021). Роль «зелёных» отелей в продвижении устойчивого туризма:",
+   "исследование иорданских отелей. Журнал управления туризмом, гостеприимством и окружающей средой, 6(2), 112-125.",
+   "2. Бансал, С., & Шарма, С. К. (2022). Практика устойчивого туризма и её влияние на индустриюгостеприимства: обзор. Международный журнал устойчивого развития и планирования, 17(3), 451-465.",
+   "3. Фарук, М., & Хан, М. (2023). Экологические инновации в туристическом секторе: на примереэкологически чистых отелей в Пакистане. Журнал экологического менеджмента и туризма, 14(1), 88-102.",
+   "4. Гуттентаг, Д. А. (2015). Устойчивый туризм: концептуальное уточнение. Актуальные проблемы туризма, 18(5), 421-432.",
+   "5. Министерство туризма и культурного наследия Республики Узбекистан. (2023). Концепция развития устойчивого туризма в Узбекистане. Ташкент.",
+   "6. Шарпли, Р. (2009). Проблемы дискурса устойчивого туризма. В книге: Раутледж: Руководство по туристическому маркетингу (сс. 159-170). Раутледж.",
+   "7. Ташкентский государственный экономический университет. (2023). «Зелёные» отели и их роль в развитии устойчивого туризма. [Веб-сайт].",
+   "8. Всемирная туристская организация (ЮНВТО). (2020). *Туризм для ЦУР: инновации ради устойчивогобудущего*. Мадрид."
+  ],
+  "file": "gjcdi-64.pdf",
+  "lang": "ru"
+ },
  "69": {
   "id": 69,
   "url": "https://glob-journal.uz/index.php/gjcdi/article/view/69",
@@ -110,6 +147,39 @@
    "[14] Grother, P., Ngan, M., & Hanaoka, K. (2019). Face Recognition Vendor Test (FRVT) Part 3: Demographic Effects. NIST Internal Report 8280. https://doi.org/10.6028/NIST.IR.8280"
   ],
   "file": "gjcdi-69.pdf",
+  "lang": "uz"
+ },
+ "280": {
+  "id": 280,
+  "url": "https://glob-journal.uz/index.php/gjcdi/article/view/280",
+  "title": "Cheksiz to‘plamlar quvvati",
+  "authors": [
+   "Hasanjon Meliquziyev Muhsinjon o‘g‘li",
+   "Usmonov Oyatulla Yoldoshali ogli",
+   "Botirva Nasiba Djurboyvna"
+  ],
+  "date": "2026/11/18",
+  "vol": "1",
+  "iss": "3",
+  "first": "840",
+  "last": "844",
+  "issn": "",
+  "doi": "10.5281/zenodo.24349757",
+  "abs": "Maqolada natural, butun, ratsional va haqiqiy sonlar to‘plamlarining quvvati taqqoslandi. Biyeksiya va elementlarni raqamlash yordamida natural, butun hamda ratsional sonlar to‘plamlarining quvvati tengligi ko‘rsatildi. Kantorning diagonal usuli haqiqiy sonlar to‘plamining sanoqsizligini asoslaydi. Qism to‘plamlar haqidagi Kantor teoremasidan haqiqiy sonlar to‘plaminikidan ham katta quvvatlar mavjudligi kelib chiqadi.",
+  "kw": [
+   "To‘plam quvvati",
+   "sanoqli to‘plam",
+   "sanoqsiz to‘plam",
+   "biyeksiya",
+   "diagonal usul",
+   "kontinuum"
+  ],
+  "refs": [
+   "[1] Hammack, R. (2018). Book of Proof. 3-nashr, 14-bob. Elektron nashr",
+   "[2] Lehman, E., Leighton, F. T., Meyer, A. R. (2015). Mathematics for Computer Science. MIT OpenCourseWare, 7-bob, 7.1-bo‘lim. Elektron nashr",
+   "[3] Bagaria, J. (2023). Basic Set Theory. Set Theory maqolasiga ilova. The Stanford Encyclopedia of Philosophy, 2024-yil kuzgi nashri. Elektron nashr"
+  ],
+  "file": "gjcdi-280.pdf",
   "lang": "uz"
  }
 }
