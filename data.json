@@ -314,5 +314,528 @@
   ],
   "file": "gjcdi-339.pdf",
   "lang": "uz"
+ },
+ "ajs-1": {
+  "id": 1,
+  "url": "https://agentojs.uz/index.php/ajs/article/view/1",
+  "title": "PDF maketidagi shrift o‘lchami va Google qidiruvida maqola nomining ko‘rinishi",
+  "authors": [
+   "Oyatulla Yo‘ldoshali o‘g‘li Usmonov"
+  ],
+  "date": "2026/12/31",
+  "vol": "1",
+  "iss": "1",
+  "first": "1",
+  "last": "4",
+  "issn": "",
+  "doi": "",
+  "abs": "Ilmiy jurnal PDF fayllarida jurnal nomi ko‘pincha maqola nomidan yirik teriladi. Ushbu ishda bunday maket Google qidiruvida maqola nomi qanday ko‘rinishiga bog‘liqligi bitta ochiq jurnal misolida o‘rganildi. 2026-yil 31-dekabrda qidiruvda chiqqan 106 ta PDF ro‘yxati olindi, ulardan 104 tasining birinchi sahifasidagi shrift o‘lchamlari dastur yordamida aniqlandi. Birorta faylda ham maqola nomi yagona eng yirik yozuv emas edi. Google 104 ta natijadan faqat 15 tasida (14,4%) maqola nomini ko‘rsatgan, qolgan 89 tasida (85,6%) jurnal nomi, uning qisqartmasi yoki ISSN qatori chiqqan. Jurnal nomi va maqola nomi bir xil o‘lchamda bo‘lgan 21 ta faylning birortasida ham maqola nomi ko‘rsatilmagan. Kuzatuv sababiy bog‘lanishni isbotlamaydi, ammo Google hujjatlaridagi tavsiyaga mos keladi. Natijalar asosida jurnal maketi uchun oddiy tekshiruv tartibi taklif etildi.",
+  "kw": [
+   "PDF maketi",
+   "shrift o‘lchami",
+   "maqola nomi",
+   "Google qidiruvi",
+   "metama’lumot",
+   "Open Journal Systems",
+   "ilmiy jurnal"
+  ],
+  "refs": [
+   "Google Scholar. Inclusion Guidelines for Webmasters. https://scholar.google.com/intl/en/scholar/inclusion.html (murojaat sanasi: 31.12.2026)",
+   "Google Search Central. Influencing your title links in search results. https://developers.google.com/search/docs/appearance/title-link (murojaat sanasi: 31.12.2026)",
+   "Beel, J., Gipp, B., Shaker, A., & Friedrich, N. (2010). SciPlore Xtract: Extracting titles from scientific PDF documents by analyzing style information (font size). In Research and Advanced Technology for Digital Libraries (ECDL 2010), Lecture Notes in Computer Science, vol. 6273 (pp. 413–416). Springer. https://doi.org/10.1007/978-3-642-15464-5_45",
+   "Lipinski, M., Yao, K., Breitinger, C., Beel, J., & Gipp, B. (2013). Evaluation of header metadata extraction approaches and tools for scientific PDF documents. In Proceedings of the 13th ACM/IEEE-CS Joint Conference on Digital Libraries (pp. 385–386). ACM. https://doi.org/10.1145/2467696.2467753",
+   "Beel, J., Gipp, B., & Wilde, E. (2010). Academic search engine optimization (ASEO): Optimizing scholarly literature for Google Scholar & Co. Journal of Scholarly Publishing, 41(2), 176–190. https://doi.org/10.3138/jsp.41.2.176",
+   "Arlitsch, K., & O’Brien, P. S. (2012). Invisible institutional repositories: Addressing the low indexing ratios of IRs in Google Scholar. Library Hi Tech, 30(1), 60–81. https://doi.org/10.1108/07378831211213210"
+  ],
+  "file": "ajs-1.pdf",
+  "j": "ajs",
+  "lang": "uz"
+ },
+ "ajs-2": {
+  "id": 2,
+  "url": "https://agentojs.uz/index.php/ajs/article/view/2",
+  "title": "Yangi O‘zbekistonda ta’lim tizimidagi islohotlar va ularning ahamiyati",
+  "authors": [
+   "Oyatulla Yo‘ldoshali o‘g‘li Usmonov"
+  ],
+  "date": "2026/12/31",
+  "vol": "1",
+  "iss": "1",
+  "first": "5",
+  "last": "10",
+  "issn": "",
+  "doi": "",
+  "abs": "Ushbu maqolada Yangi O‘zbekistonda ta’lim tizimini modernizatsiya qilishga qaratilgan islohotlarning mazmuni, ustuvor yo‘nalishlari va ijtimoiy-pedagogik ahamiyati tahlil qilinadi. Ta’lim sohasida qabul qilingan normativ-huquqiy hujjatlar, ta’lim sifati, qamrov darajasi, raqamlashtirish, kredit-modul tizimi, akademik erkinlik va xalqaro integratsiya bilan bog‘liq o‘zgarishlar ilmiy-pedagogik nuqtai nazardan yoritiladi. Shuningdek, islohotlarni samarali amalga oshirishda uchrayotgan muammolar hamda ularni bartaraf etish yo‘llari yuzasidan takliflar beriladi.",
+  "kw": [
+   "Yangi O‘zbekiston",
+   "ta’lim islohoti",
+   "ta’lim sifati",
+   "kredit-modul tizimi",
+   "raqamli ta’lim",
+   "akademik erkinlik",
+   "kompetensiya",
+   "uzluksiz ta’lim"
+  ],
+  "refs": [
+   "Azizxo‘jayeva N. N. Pedagogik texnologiyalar va pedagogik mahorat. – Toshkent: Fan va texnologiya, 2006.",
+   "Tolipov O‘. Q., Usmonboyeva M. Pedagogik texnologiyalarning tatbiqiy asoslari. – Toshkent: Fan, 2006.",
+   "Ishmuhamedov R., Yo‘ldoshev M. Ta’lim va tarbiyada innovatsion pedagogik texnologiyalar. – Toshkent: Nihol, 2013.",
+   "Slastenin V. A., Isayev I. F., Shiyanov E. N. Pedagogika. – Moskva: Akademiya, 2013.",
+   "Podlasy I. P. Pedagogika. – Moskva: Yurayt, 2011.",
+   "Selevko G. K. Sovremennye obrazovatelnye texnologii. – Moskva: Narodnoye obrazovaniye, 1998.",
+   "O‘zbekiston Respublikasining “Ta’lim to‘g‘risida”gi Qonuni. O‘RQ-637-son, 2020-yil 23-sentabr.",
+   "O‘zbekiston Respublikasi Prezidentining “O‘zbekiston Respublikasi oliy ta’lim tizimini 2030-yilgacha rivojlantirish konsepsiyasini tasdiqlash to‘g‘risida”gi Farmoni. PF-5847-son, 2019-yil 8-oktabr.",
+   "O‘zbekiston Respublikasi Prezidentining “2022–2026-yillarga mo‘ljallangan Yangi O‘zbekistonning taraqqiyot strategiyasi to‘g‘risida”gi Farmoni. PF-60-son, 2022-yil 28-yanvar.",
+   "O‘zbekiston Respublikasi Konstitutsiyasi. Yangi tahrir, 2023-yil."
+  ],
+  "file": "ajs-2.pdf",
+  "j": "ajs",
+  "lang": "uz"
+ },
+ "ajs-3": {
+  "id": 3,
+  "url": "https://agentojs.uz/index.php/ajs/article/view/3",
+  "title": "Talabalarda tanqidiy fikrlash ko‘nikmasini rivojlantirishning zamonaviy yondashuvlari",
+  "authors": [
+   "Oyatulla Yo‘ldoshali o‘g‘li Usmonov"
+  ],
+  "date": "2026/12/31",
+  "vol": "1",
+  "iss": "1",
+  "first": "11",
+  "last": "15",
+  "issn": "",
+  "doi": "",
+  "abs": "Ushbu maqolada talabalarda tanqidiy fikrlash ko‘nikmasini rivojlantirishning zamonaviy yondashuvlari pedagogik nuqtai nazardan tahlil qilinadi. Oliy ta’lim va uzluksiz ta’lim tizimida bilimning ko‘payishi, raqamli axborot oqimining kuchayishi hamda kasbiy faoliyatda mustaqil qaror qabul qilish talabi tanqidiy fikrlashni tayanch kompetensiyalardan biriga aylantirmoqda. Maqolada tanqidiy fikrlashning mohiyati, uning tarkibiy komponentlari va uni shakllantirishga xizmat qiluvchi muammoli ta’lim, case-study, debat, loyiha metodi, refleksiv yozuv, raqamli muhokama platformalari kabi yondashuvlar ko‘rib chiqiladi. Shuningdek, ushbu yondashuvlarni joriy etishda uchraydigan metodik, motivatsion va tashkiliy muammolar yoritiladi. Tahlil natijasida tanqidiy fikrlashni rivojlantirish alohida bir fan doirasida emas, balki barcha o‘quv fanlari va baholash jarayoniga integratsiyalashgan holda tashkil etilgandagina samarali bo‘lishi asoslanadi. Maqola natijalari pedagoglar uchun amaliy tavsiyalar ishlab chiqishda hamda talabaning mustaqil, asosli va mas’uliyatli fikrlash madaniyatini shakllantirishda nazariy manba bo‘lib xizmat qiladi.",
+  "kw": [
+   "tanqidiy fikrlash",
+   "talaba kompetensiyasi",
+   "muammoli ta’lim",
+   "case-study",
+   "debat",
+   "loyiha metodi",
+   "refleksiya",
+   "raqamli ta’lim",
+   "mustaqil tahlil",
+   "baholash mezonlari"
+  ],
+  "refs": [
+   "Azizxo‘jayeva, N.N. Pedagogik texnologiyalar va pedagogik mahorat. – Toshkent: Fan va texnologiya, 2006.",
+   "Brookfield, S.D. Teaching for Critical Thinking: Tools and Techniques to Help Students Question Their Assumptions. – San Francisco: Jossey-Bass, 2012.",
+   "Halpern, D.F. Thought and Knowledge: An Introduction to Critical Thinking. – 5th ed. – New York: Psychology Press, 2014.",
+   "Ochilov, M., Ochilova, N. Oliy maktab pedagogikasi. – Toshkent: Aloqachi, 2008.",
+   "Paul, R., Elder, L. The Miniature Guide to Critical Thinking: Concepts and Tools. – Foundation for Critical Thinking Press, 2014.",
+   "Ro‘ziyeva, D., Usmonboyeva, M., Holiqova, Z. Interfaol metodlar: mohiyati va qo‘llanilishi. – Toshkent: Nizomiy nomidagi TDPU, 2013.",
+   "Tolipov, O‘., Usmonboyeva, M. Pedagogik texnologiyalarning tatbiqiy asoslari. – Toshkent: Fan, 2006.",
+   "Xoliqov, A.A. Pedagogik mahorat. – Toshkent: Iqtisod-moliya, 2011."
+  ],
+  "file": "ajs-3.pdf",
+  "j": "ajs",
+  "lang": "uz"
+ },
+ "ajs-4": {
+  "id": 4,
+  "url": "https://agentojs.uz/index.php/ajs/article/view/4",
+  "title": "Ta’limda innovatsion pedagogik texnologiyalarni qo‘llash istiqbollari",
+  "authors": [
+   "Oyatulla Yo‘ldoshali o‘g‘li Usmonov"
+  ],
+  "date": "2026/12/31",
+  "vol": "1",
+  "iss": "1",
+  "first": "16",
+  "last": "19",
+  "issn": "",
+  "doi": "",
+  "abs": "Maqolada ta’lim tizimida innovatsion pedagogik texnologiyalarni qo‘llashning nazariy asoslari, amaliy imkoniyatlari va istiqbollari tahlil qilinadi. Talaba markazli yondashuv, interaktiv metodlar, raqamli platformalar, differensial ta’lim, loyihaviy faoliyat hamda refleksiv o‘qitish mexanizmlarining o‘quv jarayoni sifatiga ta’siri yoritiladi. Shuningdek, innovatsion texnologiyalarni joriy etishda uchraydigan metodik, tashkiliy va texnik muammolar ko‘rsatilib, ularni bartaraf etishga doir takliflar beriladi.",
+  "kw": [
+   "innovatsion pedagogik texnologiya",
+   "interaktiv metod",
+   "ta’lim sifati",
+   "talaba faolligi",
+   "raqamli ta’lim",
+   "teskari aloqa",
+   "kompetensiya",
+   "differensial yondashuv"
+  ],
+  "refs": [
+   "Azizxo‘jayeva N. N. Pedagogik texnologiyalar va pedagogik mahorat. – Toshkent: Fan va texnologiya, 2006.",
+   "Tolipov O‘. Q., Usmonboyeva M. Pedagogik texnologiyalarning tatbiqiy asoslari. – Toshkent: Fan, 2006.",
+   "Slastenin V. A., Isayev I. F., Shiyanov E. N. Pedagogika. – Moskva: Akademiya, 2013.",
+   "Podlasy I. P. Pedagogika. – Moskva: Yurayt, 2011.",
+   "Selevko G. K. Sovremennye obrazovatelnye texnologii. – Moskva: Narodnoye obrazovaniye, 1998.",
+   "Klarin M. V. Innovatsionnye modeli obucheniya v zarubejnyx pedagogicheskix poiskax. – Moskva: Arena, 1994.",
+   "Ochilov M., Ochilova N. O‘qitish usuli va pedagogik texnologiyalar. – Qarshi: Nasaf, 2008.",
+   "Ro‘ziyeva D., Usmonboyeva M., Holiqova Z. Interfaol metodlar: mohiyati va qo‘llanilishi. – Toshkent: TDPU, 2013."
+  ],
+  "file": "ajs-4.pdf",
+  "j": "ajs",
+  "lang": "uz"
+ },
+ "ajs-5": {
+  "id": 5,
+  "url": "https://agentojs.uz/index.php/ajs/article/view/5",
+  "title": "O‘zbekistonda raqamli texnologiyalar va zamonaviy taraqqiyot jarayonlari",
+  "authors": [
+   "Oyatulla Yo‘ldoshali o‘g‘li Usmonov"
+  ],
+  "date": "2026/12/31",
+  "vol": "1",
+  "iss": "1",
+  "first": "20",
+  "last": "24",
+  "issn": "",
+  "doi": "",
+  "abs": "Mazkur maqolada O‘zbekistonda raqamli texnologiyalarni joriy etish jarayonlari, ularning iqtisodiy, ijtimoiy va boshqaruv tizimlariga ta’siri hamda zamonaviy taraqqiyotning asosiy drayveri sifatidagi o‘rni tahlil qilinadi. Tadqiqotda raqamli transformatsiyaning davlat boshqaruvi, ta’lim, tadbirkorlik, xizmatlar sohasi, sun’iy intellekt va axborot infratuzilmasi bilan bog‘liq yo‘nalishlari yoritiladi. Shuningdek, raqamlashtirish jarayonida yuzaga kelayotgan institutsional, texnik va kadrlar bilan bog‘liq muammolar ham muhokama qilinadi. Muallif raqamli taraqqiyotning barqaror modelini shakllantirish uchun infratuzilma, inson kapitali, kiberxavfsizlik va normativ-huquqiy bazani uyg‘un rivojlantirish zarurligini asoslaydi.",
+  "kw": [
+   "raqamli texnologiyalar",
+   "raqamli iqtisodiyot",
+   "zamonaviy taraqqiyot",
+   "innovatsiya",
+   "elektron hukumat",
+   "sun’iy intellekt",
+   "axborot infratuzilmasi",
+   "O‘zbekiston",
+   "raqamlashtirish",
+   "inson kapitali"
+  ],
+  "refs": [
+   "Castells, M. The Rise of the Network Society. Oxford: Blackwell Publishers, 2010.",
+   "Tapscott, D. The Digital Economy: Promise and Peril in the Age of Networked Intelligence. New York: McGraw-Hill, 1996.",
+   "Schwab, K. The Fourth Industrial Revolution. Geneva: World Economic Forum, 2016.",
+   "Negroponte, N. Being Digital. New York: Vintage Books, 1995.",
+   "Karimov, B., Yusupov, A. Raqamli iqtisodiyot asoslari. Toshkent: Iqtisodiyot, 2021.",
+   "Abdullayev, Q. Axborot-kommunikatsiya texnologiyalari. Toshkent: O‘qituvchi, 2020.",
+   "O‘zbekiston Respublikasi Prezidentining 2020-yil 5-oktabrdagi PF-6079-son Farmoni. “Raqamli O‘zbekiston – 2030” strategiyasini tasdiqlash va uni samarali amalga oshirish chora-tadbirlari to‘g‘risida.",
+   "O‘zbekiston Respublikasi Prezidentining 2024-yil 14-oktabrdagi PQ-358-son qarori. Sun’iy intellekt texnologiyalarini 2030-yilgacha rivojlantirish strategiyasi.",
+   "O‘zbekiston Respublikasi Prezidentining 2023-yil 11-sentabrdagi PF-158-son Farmoni. “O‘zbekiston – 2030” strategiyasi to‘g‘risida.",
+   "O‘zbekiston Respublikasi Konstitutsiyasi. Yangi tahrir. Toshkent, 2023."
+  ],
+  "file": "ajs-5.pdf",
+  "j": "ajs",
+  "lang": "uz"
+ },
+ "ajs-6": {
+  "id": 6,
+  "url": "https://agentojs.uz/index.php/ajs/article/view/6",
+  "title": "Yoshlar dunyoqarashini shakllantirishda ma’naviy qadriyatlarning o‘rni",
+  "authors": [
+   "Oyatulla Yo‘ldoshali o‘g‘li Usmonov"
+  ],
+  "date": "2026/12/31",
+  "vol": "1",
+  "iss": "1",
+  "first": "25",
+  "last": "28",
+  "issn": "",
+  "doi": "",
+  "abs": "Mazkur maqolada yoshlar dunyoqarashini shakllantirishda ma’naviy qadriyatlarning o‘rni ijtimoiy-pedagogik nuqtai nazardan tahlil qilinadi. Milliy va umuminsoniy qadriyatlarning mazmuni, ularning yosh avlod tafakkuri, axloqiy qarashlari, fuqarolik pozitsiyasi hamda hayotiy tanlovlariga ta’sir etish mexanizmlari yoritiladi. Shuningdek, globallashuv, axborot oqimi va ommaviy madaniyat sharoitida ma’naviy tarbiya samaradorligini oshirishga xizmat qiladigan zamonaviy yondashuvlar ko‘rsatilib, ta’lim muassasasi, oila va ijtimoiy muhit hamkorligining ustuvor yo‘nalishlari asoslab beriladi.",
+  "kw": [
+   "ma’naviy qadriyatlar",
+   "yoshlar dunyoqarashi",
+   "ma’naviy tarbiya",
+   "milliy qadriyat",
+   "umuminsoniy qadriyat",
+   "axloqiy kamolot",
+   "ijtimoiylashuv",
+   "ta’lim-tarbiya",
+   "ma’naviy immunitet",
+   "shaxs rivoji"
+  ],
+  "refs": [
+   "Karimov I. A. Yuksak ma’naviyat – yengilmas kuch. – Toshkent: Ma’naviyat, 2008.",
+   "Hamdamova M. Ma’naviyat asoslari. – Toshkent, 2008.",
+   "Musurmonova O., Qarshiboyev M., Qo‘chqorov R. Milliy istiqlol g‘oyasi va ma’naviyat asoslari. – Toshkent: Ma’naviyat, 2015.",
+   "Mavlonova R. A., Rahmonqulova N. H., Matnazarova K. O. va boshq. Umumiy pedagogika. – Toshkent, 2018.",
+   "Yusupov E. Inson kamolotining ma’naviy asoslari. – Toshkent: Universitet, 1998.",
+   "Ibragimov X., Quronov M. Umumiy pedagogika. – Toshkent: Sahhof, 2023."
+  ],
+  "file": "ajs-6.pdf",
+  "j": "ajs",
+  "lang": "uz"
+ },
+ "ajs-7": {
+  "id": 7,
+  "url": "https://agentojs.uz/index.php/ajs/article/view/7",
+  "title": "O‘zbekistonda yoshlar siyosati va uning jamiyat taraqqiyotidagi o‘rni",
+  "authors": [
+   "Oyatulla Yo‘ldoshali o‘g‘li Usmonov"
+  ],
+  "date": "2026/12/31",
+  "vol": "1",
+  "iss": "1",
+  "first": "29",
+  "last": "33",
+  "issn": "",
+  "doi": "",
+  "abs": "Mazkur maqolada O‘zbekistonda yoshlar siyosatining shakllanishi, normativ-huquqiy asoslari va jamiyat taraqqiyotiga ko‘rsatadigan ta’siri tahlil qilinadi. Yoshlar siyosati ijtimoiy qo‘llab-quvvatlash choralari yig‘indisi emas, balki inson kapitalini rivojlantirish, fuqarolik mas’uliyatini kuchaytirish, bandlikni oshirish, ta’lim sifatini yaxshilash va ma’naviy tarbiyani mustahkamlashga xizmat qiluvchi kompleks tizim ekanligi asoslanadi. Tadqiqotda tizimli tahlil, qiyosiy yondashuv va kontent tahlili metodlaridan foydalanildi. Natijada yoshlar siyosatini ta’lim, mahalla, oila, bandlik, raqamli boshqaruv va jamoatchilik ishtiroki bilan integratsiyalash O‘zbekistonning barqaror rivojlanishi uchun muhim shart ekani ko‘rsatildi. Maqolada mavjud muammolar, ularning sabablari va amaliy takliflar ham yoritildi.",
+  "kw": [
+   "yoshlar siyosati",
+   "inson kapitali",
+   "ma’naviy tarbiya",
+   "fuqarolik faolligi",
+   "bandlik",
+   "ta’lim",
+   "innovatsiya",
+   "mahalla",
+   "raqamli ko‘nikma",
+   "ijtimoiy taraqqiyot"
+  ],
+  "refs": [
+   "Karimov I.A. Yuksak ma’naviyat – yengilmas kuch. Toshkent: Ma’naviyat, 2008.",
+   "Hamdamova M. Ma’naviyat asoslari. Toshkent: Fan va texnologiya, 2008.",
+   "Imomnazarov M. Milliy ma’naviyatimiz asoslari. Toshkent: O‘zbekiston faylasuflari milliy jamiyati nashriyoti, 2006.",
+   "O‘RQ-406-son. Yoshlarga oid davlat siyosati to‘g‘risida. 2016-yil 14-sentabr.",
+   "23-son qaror. O‘zbekistonda yoshlarga oid davlat siyosatini 2025-yilgacha rivojlantirish konsepsiyasini tasdiqlash to‘g‘risida. 2021-yil 18-yanvar.",
+   "PF-37-son. “O‘zbekiston-2030” strategiyasini “Yoshlar va biznesni qo‘llab-quvvatlash yili”da amalga oshirishga oid davlat dasturi to‘g‘risida. 2024-yil 21-fevral."
+  ],
+  "file": "ajs-7.pdf",
+  "j": "ajs",
+  "lang": "uz"
+ },
+ "ajs-8": {
+  "id": 8,
+  "url": "https://agentojs.uz/index.php/ajs/article/view/8",
+  "title": "Tarixiy manbalarni o‘rganishda zamonaviy ilmiy yondashuvlar",
+  "authors": [
+   "Oyatulla Yo‘ldoshali o‘g‘li Usmonov"
+  ],
+  "date": "2026/12/31",
+  "vol": "1",
+  "iss": "1",
+  "first": "34",
+  "last": "37",
+  "issn": "",
+  "doi": "",
+  "abs": "Mazkur maqolada tarixiy manbalarni o‘rganishda qo‘llanilayotgan zamonaviy ilmiy yondashuvlarning nazariy va amaliy jihatlari tahlil qilinadi. Tarixiy manbalarni tanlash, tavsiflash, tasniflash, tashqi va ichki tanqid asosida tekshirish, qiyosiy va tizimli tahlil qilish, interdisiplinar yondashuvlardan foydalanish hamda raqamli gumanitar texnologiyalarni tatbiq etish masalalari yoritiladi. Shuningdek, tarixiy haqiqatni tiklashda manba ishonchliligi, muallif pozitsiyasi, davr ruhiyati va kontekstning o‘rni ochib berilib, zamonaviy metodologiya tarixshunoslikning analitik imkoniyatlarini kengaytirishi asoslab beriladi.",
+  "kw": [
+   "tarixiy manba",
+   "manbashunoslik",
+   "tashqi tanqid",
+   "ichki tanqid",
+   "tarixiy metod",
+   "qiyosiy tahlil",
+   "interdisiplinar yondashuv",
+   "raqamli gumanitar fanlar",
+   "tarixshunoslik"
+  ],
+  "refs": [
+   "Bloch, M. The Historian’s Craft. New York: Vintage Books, 1964.",
+   "Carr, E. H. What Is History? London: Penguin Books, 1964.",
+   "Howell, M. C., Prevenier, W. From Reliable Sources: An Introduction to Historical Methods. Ithaca: Cornell University Press, 2001.",
+   "Langlois, Ch. V., Seignobos, Ch. Introduction to the Study of History. London: Duckworth, 1912.",
+   "Tosh, J. The Pursuit of History. London: Routledge, 2015.",
+   "Ahmedov, B. O‘zbekiston tarixi manbalari. Toshkent: O‘qituvchi, 2001.",
+   "Ziyo, A. O‘zbek davlatchiligi tarixi. Toshkent: Sharq, 2000.",
+   "Shamsutdinov, R., Karimov, Sh. Vatan tarixi. Toshkent: Sharq, 2010."
+  ],
+  "file": "ajs-8.pdf",
+  "j": "ajs",
+  "lang": "uz"
+ },
+ "ajs-9": {
+  "id": 9,
+  "url": "https://agentojs.uz/index.php/ajs/article/view/9",
+  "title": "O‘zbekistonda fuqarolik jamiyatining shakllanish bosqichlari",
+  "authors": [
+   "Oyatulla Yo‘ldoshali o‘g‘li Usmonov"
+  ],
+  "date": "2026/12/31",
+  "vol": "1",
+  "iss": "1",
+  "first": "38",
+  "last": "41",
+  "issn": "",
+  "doi": "",
+  "abs": "Mazkur maqolada O‘zbekistonda fuqarolik jamiyatining shakllanish bosqichlari tarixiylik, tizimlilik va qiyosiy tahlil yondashuvlari asosida o‘rganildi. Mustaqillik yillarida jamiyatni demokratlashtirish, fuqarolarning o‘zini o‘zi boshqarish institutlarini mustahkamlash, nodavlat notijorat tashkilotlari, ommaviy axborot vositalari va jamoatchilik nazoratining rivojlanishi bosqichma-bosqich tahlil qilindi. Shuningdek, fuqarolik jamiyatining huquqiy asoslari, institutsional mexanizmlari va ularni takomillashtirishga xizmat qilgan zamonaviy islohotlarning mazmuni ochib berildi.",
+  "kw": [
+   "fuqarolik jamiyati",
+   "nodavlat notijorat tashkilotlari",
+   "mahalla",
+   "jamoatchilik nazorati",
+   "demokratik islohotlar",
+   "Konstitutsiya",
+   "Yangi O‘zbekiston",
+   "ijtimoiy sheriklik",
+   "ommaviy axborot vositalari"
+  ],
+  "refs": [
+   "O‘zbekistonning eng yangi tarixi: oliy ta’lim muassasalari uchun darslik. Toshkent, 2021.",
+   "Siyosatshunoslik: darslik. Toshkent, 2020.",
+   "Davlat va huquq nazariyasi: darslik. Toshkent, 2019.",
+   "Fuqarolik jamiyati asoslari: o‘quv qo‘llanma. Toshkent, 2018.",
+   "O‘zbekiston Respublikasi Konstitutsiyasi. 2023-yil 30-aprel.",
+   "O‘zbekiston Respublikasida demokratik islohotlarni yanada chuqurlashtirish va fuqarolik jamiyatini rivojlantirish konsepsiyasini amalga oshirish yuzasidan harakat dasturi to‘g‘risida. 2010-yil 30-dekabr.",
+   "“O‘zbekiston – 2030” strategiyasi to‘g‘risida. 2023-yil 11-sentabr.",
+   "Fuqarolik jamiyatini rivojlantirish sohasiga oid zamonaviy normativ-huquqiy hujjatlar to‘plami. Toshkent, 2024."
+  ],
+  "file": "ajs-9.pdf",
+  "j": "ajs",
+  "lang": "uz"
+ },
+ "ajs-10": {
+  "id": 10,
+  "url": "https://agentojs.uz/index.php/ajs/article/view/10",
+  "title": "O‘zbekistonda ommaviy axborot vositalari va so‘z erkinligining rivojlanishi",
+  "authors": [
+   "Oyatulla Yo‘ldoshali o‘g‘li Usmonov"
+  ],
+  "date": "2026/12/31",
+  "vol": "1",
+  "iss": "1",
+  "first": "42",
+  "last": "46",
+  "issn": "",
+  "doi": "",
+  "abs": "Mazkur maqolada O‘zbekistonda ommaviy axborot vositalari hamda so‘z erkinligining shakllanishi va rivojlanishi tarixiy-huquqiy yondashuv asosida tahlil qilinadi. Tadqiqotda mustaqillik yillarida OAV tizimining bosqichma-bosqich o‘zgarishi, axborot makonining kengayishi, qonunchilik bazasining takomillashuvi, davlat va jamiyat o‘rtasidagi kommunikativ aloqalarning kuchayishi, shuningdek raqamli texnologiyalar sharoitida jurnalistikaning vazifalari ko‘rib chiqiladi. Maqolada so‘z erkinligi demokratik huquqiy davlat va fuqarolik jamiyati rivojining muhim ko‘rsatkichi sifatida baholanadi. Shu bilan birga, media savodxonlikning pastligi, axborot xavfsizligi, mas’uliyatli so‘z va professional jurnalistika standartlariga rioya etish bilan bog‘liq muammolar ham yoritiladi. Tadqiqot natijasida O‘zbekistonda OAV erkinligini ta’minlash faqat normativ-huquqiy kafolatlar bilangina emas, balki ochiq muloqot madaniyati, institutsional islohotlar va jurnalistlarning kasbiy salohiyatini oshirish orqali mustahkamlanishi asoslab beriladi.",
+  "kw": [
+   "ommaviy axborot vositalari",
+   "so‘z erkinligi",
+   "jurnalistika",
+   "axborot erkinligi",
+   "fuqarolik jamiyati",
+   "media makon",
+   "demokratik islohotlar",
+   "raqamli kommunikatsiya",
+   "oshkoralik",
+   "axborot xavfsizligi"
+  ],
+  "refs": [
+   "O‘zbekiston Respublikasi Konstitutsiyasi. – Toshkent: O‘zbekiston, 2023.",
+   "O‘zbekiston Respublikasining “Ommaviy axborot vositalari to‘g‘risida”gi Qonuni. – Toshkent, 1997; yangi tahrir 2007.",
+   "O‘zbekiston Respublikasining “Axborot olish kafolatlari va erkinligi to‘g‘risida”gi Qonuni. – Toshkent, 1997.",
+   "O‘zbekiston Respublikasining “Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonuni. – Toshkent, 2002.",
+   "McQuail, D. McQuail’s Mass Communication Theory. – London: Sage, 2010.",
+   "Castells, M. Communication Power. – Oxford: Oxford University Press, 2009.",
+   "Kovach, B., Rosenstiel, T. The Elements of Journalism. – New York: Crown, 2021.",
+   "Fiske, J. Introduction to Communication Studies. – London: Routledge, 2010.",
+   "Webster, F. Theories of the Information Society. – London: Routledge, 2014.",
+   "Schudson, M. Why Democracies Need an Unlovable Press. – Cambridge: Polity Press, 2008."
+  ],
+  "file": "ajs-10.pdf",
+  "j": "ajs",
+  "lang": "uz"
+ },
+ "ajs-11": {
+  "id": 11,
+  "url": "https://agentojs.uz/index.php/ajs/article/view/11",
+  "title": "O‘zbekistonda qishloq xo‘jaligi sohasidagi islohotlarning tarixiy tahlili",
+  "authors": [
+   "Oyatulla Yo‘ldoshali o‘g‘li Usmonov"
+  ],
+  "date": "2026/12/31",
+  "vol": "1",
+  "iss": "1",
+  "first": "47",
+  "last": "50",
+  "issn": "",
+  "doi": "",
+  "abs": "Mazkur maqolada O‘zbekistonda qishloq xo‘jaligi sohasida mustaqillik yillarida amalga oshirilgan islohotlar tarixiy nuqtayi nazardan tahlil qilinadi. Agrar sohaning bozor munosabatlariga moslashtirilishi, yer va mulk munosabatlarining bosqichma-bosqich yangilanishi, fermerlik harakati, dehqon xo‘jaliklari, paxta-g‘alla tizimidan diversifikatsiyalashgan ishlab chiqarishga o‘tish, klasterlashuv, suv tejovchi texnologiyalar va boshqaruv mexanizmlarining takomillashuvi yoritiladi. Tadqiqotda agrar islohotlarning nafaqat iqtisodiy, balki ijtimoiy, hududiy va siyosiy ahamiyati ham ko‘rsatib beriladi. Shuningdek, islohotlarning ijobiy natijalari bilan bir qatorda ularning murakkab jihatlari, xususan resurslardan samarali foydalanish, yer unumdorligini saqlash, suv tanqisligi, bozor infratuzilmasi va fermer manfaatlari o‘rtasidagi muvozanat masalalari ham tahlil qilinadi.",
+  "kw": [
+   "qishloq xo‘jaligi",
+   "agrar islohotlar",
+   "fermer xo‘jaligi",
+   "dehqon xo‘jaligi",
+   "klaster tizimi",
+   "yer munosabatlari",
+   "suv resurslari",
+   "oziq-ovqat xavfsizligi",
+   "tarixiy tahlil",
+   "bozor iqtisodiyoti"
+  ],
+  "refs": [
+   "Karimov I.A. O‘zbekiston – bozor munosabatlariga o‘tishning o‘ziga xos yo‘li. – Toshkent: O‘zbekiston, 1993.",
+   "Mirziyoyev Sh.M. Erkin va farovon, demokratik O‘zbekiston davlatini birgalikda barpo etamiz. – Toshkent: O‘zbekiston, 2017.",
+   "Murtazayev O., Ahrorov F.B. Qishloq xo‘jaligi iqtisodiyoti. – Toshkent: ILM ZIYO, 2017.",
+   "Umurzoqov O‘.P., Toshboyev A.J., Rashidov J., Toshboyev A.A. Qishloq xo‘jaligi iqtisodiyoti va menejmenti. – Toshkent: Iqtisod-Moliya, 2008.",
+   "Turobova H.R. Agrobiznesni tashkil etish va boshqarish. – Buxoro: Buxoro davlat universiteti, 2021.",
+   "Yer tuzish asoslari. O‘quv qo‘llanma. – Toshkent, 2021.",
+   "O‘zbekiston Respublikasi Prezidentining 2019-yil 23-oktabrdagi PF-5853-son Farmoni.",
+   "O‘zbekiston Respublikasi Prezidentining 2020-yil 10-iyuldagi PF-6024-son Farmoni."
+  ],
+  "file": "ajs-11.pdf",
+  "j": "ajs",
+  "lang": "uz"
+ },
+ "ajs-12": {
+  "id": 12,
+  "url": "https://agentojs.uz/index.php/ajs/article/view/12",
+  "title": "O‘zbekistonning eng yangi tarixida madaniyat va san’at sohasidagi yutuqlar",
+  "authors": [
+   "Oyatulla Yo‘ldoshali o‘g‘li Usmonov"
+  ],
+  "date": "2026/12/31",
+  "vol": "1",
+  "iss": "1",
+  "first": "51",
+  "last": "54",
+  "issn": "",
+  "doi": "",
+  "abs": "Mazkur maqolada O‘zbekistonning eng yangi tarixi doirasida madaniyat va san’at sohalarida erishilgan yutuqlar, ularning milliy o‘zlikni anglash, ma’naviy yangilanish, xalqaro nufuzning ortishi hamda jamiyat taraqqiyotiga ta’siri tahlil qilinadi. Tadqiqotda mustaqillikdan keyingi davrda milliy madaniy merosni tiklash, teatr, musiqa, tasviriy san’at, muzeylar, xalq amaliy san’ati, madaniy diplomatiya va kreativ industriyalarning rivojlanish bosqichlari yoritiladi. Shuningdek, davlat siyosati, institutsional islohotlar hamda xalqaro tan olinayotgan nomoddiy meros namunalari asosida sohadagi ijobiy siljishlar va mavjud muammolar umumlashtiriladi.",
+  "kw": [
+   "eng yangi tarix",
+   "madaniyat",
+   "san’at",
+   "ma’naviyat",
+   "madaniy meros",
+   "teatr",
+   "muzey",
+   "nomoddiy meros",
+   "milliy tiklanish",
+   "madaniy diplomatiya"
+  ],
+  "refs": [
+   "O‘zbekistonning eng yangi tarixi: o‘quv qo‘llanma. – Namangan: NamDU, 2024.",
+   "O‘zbekistonning madaniyati va san’ati tarixi: o‘quv qo‘llanma. – Namangan: NamDU, 2024.",
+   "Madaniyatshunoslik fanidan ma’ruzalar matni / tuzuvchi A. G‘afurov. – Buxoro, 2014.",
+   "Karimov I.A. Yuksak ma’naviyat – yengilmas kuch. – Toshkent: Ma’naviyat, 2008.",
+   "O‘zbekiston Respublikasi Qonuni. Madaniy faoliyat va madaniyat tashkilotlari to‘g‘risida. – Toshkent, 2021.",
+   "O‘zbekiston Respublikasi Prezidenti Farmoni. Madaniyat va san’at sohasining jamiyat hayotidagi o‘rni va ta’sirini yanada oshirish chora-tadbirlari to‘g‘risida. – Toshkent, 2020."
+  ],
+  "file": "ajs-12.pdf",
+  "j": "ajs",
+  "lang": "uz"
+ },
+ "ajs-13": {
+  "id": 13,
+  "url": "https://agentojs.uz/index.php/ajs/article/view/13",
+  "title": "Yangi O‘zbekistonda urbanizatsiya va hududiy rivojlanish jarayonlari",
+  "authors": [
+   "Oyatulla Yo‘ldoshali o‘g‘li Usmonov"
+  ],
+  "date": "2026/12/31",
+  "vol": "1",
+  "iss": "1",
+  "first": "55",
+  "last": "59",
+  "issn": "",
+  "doi": "",
+  "abs": "Mazkur maqolada Yangi O‘zbekiston sharoitida urbanizatsiya siyosatining mazmuni, hududiy rivojlanishning institutsional asoslari, shahar va qishloq makonining o‘zaro bog‘liqligi hamda hududlarni kompleks rivojlantirish yo‘nalishlari tahlil qilinadi. Shuningdek, urbanizatsiya jarayonlarini boshqarishda infratuzilma, uy-joy siyosati, investitsiyalar, aglomeratsiyalar, ekologik barqarorlik va raqamli boshqaruv vositalarining o‘rni yoritiladi.",
+  "kw": [
+   "urbanizatsiya",
+   "hududiy rivojlanish",
+   "Yangi O‘zbekiston",
+   "aglomeratsiya",
+   "infratuzilma",
+   "shaharsozlik",
+   "mintaqaviy siyosat",
+   "renovatsiya",
+   "uy-joy bozori",
+   "kompleks rivojlanish"
+  ],
+  "refs": [
+   "Shodiyev M., Soliyev A. Shaharlar geografiyasi. O‘quv qo‘llanma. Samarqand: SamDU nashri.",
+   "Soliyev A. va boshqalar. Aholi geografiyasi. O‘quv qo‘llanma. Samarqand: SamDU nashri.",
+   "O‘lmasov A., Vahobov A. Iqtisodiyot nazariyasi. Darslik. Toshkent: Iqtisod-Moliya, 2014.",
+   "Usmonov Q., Sodiqov M., Burxonova S. O‘zbekiston tarixi. Darslik. Toshkent: Iqtisod-Moliya.",
+   "Yangi tahrirdagi O‘zbekiston Respublikasi Konstitutsiyasi. O‘quv qo‘llanma. Toshkent, 2024.",
+   "O‘zbekiston Respublikasi Prezidentining 2019-yil 10-yanvardagi PF-5623-son Farmoni “Urbanizatsiya jarayonlarini tubdan takomillashtirish chora-tadbirlari to‘g‘risida”.",
+   "O‘zbekiston Respublikasi Prezidentining 2023-yil 11-sentabrdagi PF-158-son Farmoni “O‘zbekiston – 2030” strategiyasi to‘g‘risida”.",
+   "O‘zbekiston Respublikasi Prezidentining 2024-yil 4-martdagi PQ-109-son Qarori “O‘zbekiston – 2030” strategiyasini 2024-yilda amalga oshirishga oid davlat dasturi to‘g‘risida”.",
+   "2022–2026-yillarga mo‘ljallangan Yangi O‘zbekistonning taraqqiyot strategiyasi. Rasmiy matn."
+  ],
+  "file": "ajs-13.pdf",
+  "j": "ajs",
+  "lang": "uz"
  }
 }
